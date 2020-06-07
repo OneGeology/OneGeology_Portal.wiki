@@ -1,6 +1,6 @@
-Version 2020.0 changelog :
+# Version 2020.0 changelog :
 
-Map behavior :
+## Map behavior :
 * The GFI (GetFeatureInfo) popin has been replaced by a bigger resizable panel
 * Openstreetmap background has been updated to an up to date version
 * Search engine ; ability to look for  : 
@@ -11,10 +11,10 @@ Map behavior :
   * GeoSciML and ERML-Lite vocabulary to filter layers on your map 
   * Zoom on your own position
 
-Save view panel ;
+## Save view panel :
 * Export map as a pdf
 
-Datasets panel 
+## Datasets panel :
 * Displayed dataset tab :
   * Interactions and informations about filtered layers
 * Layer’s information panel – Analysis tab :
