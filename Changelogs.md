@@ -4,19 +4,18 @@ Map behavior :
 * The GFI (GetFeatureInfo) popin has been replaced by a bigger resizable panel
 * Openstreetmap background has been updated to an up to date version
 * Search engine ; ability to look for  : 
-> * Locations 
-> * Layers from catalog (and add them to the map by a simple click)
-> * Pasting a wms service url displays available layers on this service (and add them to the map by a simple click) 
-> * Shortcut to the catalog
-> * GeoSciML and ERML-Lite vocabulary to filter layers on your map 
-> * Zoom on your own position
+** Locations 
+** Layers from catalog (and add them to the map by a simple click)
+** Pasting a wms service url displays available layers on this service (and add them to the map by a simple click) 
+** Shortcut to the catalog
+** GeoSciML and ERML-Lite vocabulary to filter layers on your map 
+** Zoom on your own position
 
 Save view panel ;
 * Export map as a pdf
 
 Datasets panel 
 * Displayed dataset tab :
-> * Interactions and informations about filtered layers
-
+** Interactions and informations about filtered layers
 * Layer’s information panel – Analysis tab :
-> * Download generated SLD 
+** Download generated SLD 
