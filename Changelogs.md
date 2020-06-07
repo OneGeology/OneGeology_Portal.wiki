@@ -16,6 +16,6 @@ Save view panel ;
 
 Datasets panel 
 * Displayed dataset tab :
- * Interactions and informations about filtered layers
+  * Interactions and informations about filtered layers
 * Layer’s information panel – Analysis tab :
- * Download generated SLD 
+  * Download generated SLD 
