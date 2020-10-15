@@ -1,3 +1,11 @@
+# Version 2020.0.1 changelog
+
+## General
+* Fixing Bing base map issue
+* Adding credit to Bing and OSM base map
+* Updating documentation link
+
+
 # Version 2020.0 changelog
 
 ## Map behavior
