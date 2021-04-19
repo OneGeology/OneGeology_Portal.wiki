@@ -1,3 +1,14 @@
+# Version 2021.0.0 changelog
+
+## General
+* Migration to OpenLayer 6
+* WFS support from search bar
+* WFS queries available when WFS service is added to the map
+* Fixing issues with portrayal feature
+* Fixing issues with KML file generation
+* Adding OpenTopoMap as a basemap
+
+
 # Version 2020.0.1 changelog
 
 ## General
