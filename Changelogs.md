@@ -7,7 +7,15 @@
 * Fixing issues with portrayal feature
 * Fixing issues with KML file generation
 * Adding OpenTopoMap as a basemap
-
+* New quick access url parameters are available
+* * autolayer : disable autolayer on start of the portal
+* * * example : http://onegeology.brgm.fr/OnegeologyGlobal//?autolayer=false
+* * serviceUrl : display available layers of a service on start of the portal
+* * * example : http://onegeology.brgm.fr/OnegeologyGlobal//?serviceUrl=http://geoserver.cprm.gov.br:80/geoserver/ows&autolayer=false
+* * layername : used with serviceUrl parameter - add this specific layer on start of the portal (default WMS)
+* * * example : http://onegeology.brgm.fr/OnegeologyGlobal//?serviceUrl=http://geoserver.cprm.gov.br:80/geoserver/ows&layername=CPRM_EN_Bedrock_and_Age:BRA_CPRM_1M_Bedrock&autolayer=false
+* * serviceType : used with serviceUrl and layername parameter - add this specific layer on start of the portal using WMS or WFS
+* * * example : http://onegeology.brgm.fr/OnegeologyGlobal//?serviceUrl=http://ogc.bgs.ac.uk:80/digmap625k_gsml_insp_gs/ows&autolayer=false&layername=gsmlp%3AGBR_BGS_625k_BA_INSP&serviceType=WFS
 
 # Version 2020.0.1 changelog
 
