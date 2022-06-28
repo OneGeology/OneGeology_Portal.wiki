@@ -1,3 +1,18 @@
+# Version 2022.1.0 changelog
+## General
+* Adding WMTS support
+* Adding WMS-T support
+* Adding 24 hours catalog cache on server side
+
+# Version 2022.0.0 changelog
+## General
+* Geographic area managed with UN M49 codes
+* Bug fixing on catalog call
+* Fixing WMC import
+* Adding auto import from param url and import by url
+* Adding a generate url feature
+* Adding information on metadata : "Download feature available"
+
 # Version 2021.0.0 changelog
 
 ## General
