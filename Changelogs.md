@@ -2,6 +2,7 @@
 * Fix for spaces in service URL (example https://github.com/OneGeology/TechnicalDiscussion/issues/78)
 * Fix for creating WMC (https://github.com/OneGeology/TechnicalDiscussion/issues/88)
 * Fix for KML creation following OpenLayers upgrade (https://github.com/OneGeology/TechnicalDiscussion/issues/86)
+* Fix for wrong URL in KML (https://github.com/OneGeology/TechnicalDiscussion/issues/27)
 
 # Version 2022.1.0 changelog
 ## General
