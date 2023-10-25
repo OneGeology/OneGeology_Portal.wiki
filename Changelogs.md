@@ -1,6 +1,6 @@
 # Version 2023.1.0 changelog
 * Fix for spaces in service URL (example https://github.com/OneGeology/TechnicalDiscussion/issues/78)
-* Fix for creating WMC
+* Fix for creating WMC (https://github.com/OneGeology/TechnicalDiscussion/issues/88)
 
 # Version 2022.1.0 changelog
 ## General
